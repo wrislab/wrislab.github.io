@@ -11,13 +11,17 @@
   body { background: var(--bg); color: var(--ink); font: 1.25rem/1.65 Newsreader, Georgia, serif;
          min-height: 100vh; display: flex; flex-direction: column; }
   main, footer { width: min(36rem, 100% - 3rem); margin-inline: auto; }
-  main { flex: 1; padding: clamp(4rem, 14vh, 9rem) 0 4rem; }
+  main { flex: 1; padding: clamp(3rem, 10vh, 6rem) 0 3rem; }
   h1 { font-weight: 400; font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1.1; margin-bottom: 1.5rem; }
-  h2 { font-weight: 400; font-style: italic; font-size: 1.25rem; color: var(--soft); margin: 3rem 0 .5rem; }
-  h3 { font-weight: 400; font-size: 1.1rem; margin: 1.5rem 0 .25rem; }
+  h2 { font-weight: 400; font-size: 1.6rem; line-height: 1.3; margin-top: 4rem; }
+  .sub { color: var(--soft); font-style: italic; margin-bottom: 1rem; }
   ul { list-style: none; }
-  a { color: inherit; text-underline-offset: .2em; }
-  nav { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 3rem; }
+  li { padding: .9rem 0; }
+  li a { display: block; font-size: 1.3rem; margin-bottom: .35rem; }
+  li p { font-size: 1.05rem; color: var(--soft); }
+  a { color: inherit; text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+  nav { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2.5rem; }
   footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--soft); }
   blockquote { font-style: italic; }
   cite { display: block; margin-top: .5rem; font-size: 1rem; font-style: normal; }
@@ -26,13 +30,19 @@
 <body>
 <main>
   <h1>Rafiqul Islam Sifat</h1>
-  <p>I’m a Psychology graduate based in Dhaka. I like reading, fitness, and cricket. </p>
+  <p>I’m a psychology graduate based in Dhaka. I like reading, fitness and cricket.</p>
 
-  <h2>Few things I made for myself</h2>
-  <h3>Thought to share them with you too.</h3>
+  <h2>A few things I made for myself</h2>
+  <p class="sub">I thought I’d share them with you too.</p>
   <ul>
-    <li><a href="https://github.com/wrislab/youtube-fullscreen-resizer">YouTube Fullscreen Resizer</a>, it helps you minimize the area taken by low resolution videos in fullscreen mode on larger screens, so that you do not get irritated by the broken resolution, and get distracted as well.</li>
-    <li>A <a href="https://github.com/wrislab/freedrawing">Booklist of All Copyright-free Drawing Books</a>, hope atleast something helps.</li>
+    <li>
+      <a href="https://github.com/wrislab/youtube-fullscreen-resizer">YouTube Fullscreen Resizer</a>
+      <p>Shrinks low-resolution videos in fullscreen on larger screens, so the blurry picture doesn’t irritate or distract you.</p>
+    </li>
+    <li>
+      <a href="https://github.com/wrislab/freedrawing">Copyright-free drawing books</a>
+      <p>A list of drawing books that are free to use. I hope at least something in it helps.</p>
+    </li>
   </ul>
 
   <nav aria-label="Contact">
